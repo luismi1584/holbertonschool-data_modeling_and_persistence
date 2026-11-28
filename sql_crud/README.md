@@ -31,3 +31,6 @@ This project introduces SQL and the relational model using SQLite.
 | 5-update_by_id.sql | Updates the price of the book with ID 3. |
 | 5-update_by_condition.sql | Increases stock by 5 for books published before 2000. |
 | 5-update_with_and.sql | Reduces the price of qualifying Tech books by 10 percent. |
+| 6-delete_by_id.sql | Deletes the book with ID 8. |
+| 6-delete_by_condition.sql | Deletes all books with zero stock. |
+| 6-delete_with_and.sql | Deletes books published before 1950 with a price below 9. |
