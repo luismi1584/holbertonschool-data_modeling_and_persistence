@@ -34,3 +34,7 @@ This project introduces SQL and the relational model using SQLite.
 | 6-delete_by_id.sql | Deletes the book with ID 8. |
 | 6-delete_by_condition.sql | Deletes all books with zero stock. |
 | 6-delete_with_and.sql | Deletes books published before 1950 with a price below 9. |
+| 7-order_by_price_asc.sql | Retrieves all books ordered by price ascending. |
+| 7-order_by_year_desc.sql | Retrieves all books ordered by publication year descending. |
+| 7-limit_results.sql | Retrieves the three cheapest books. |
+| 7-order_and_limit.sql | Retrieves the five books with the highest stock. |
