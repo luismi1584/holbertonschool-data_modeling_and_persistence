@@ -22,3 +22,4 @@ This project introduces SQL and the relational model using SQLite.
 | --- | --- |
 | 0-create_table.sql | Creates the books table with appropriate types and constraints. |
 | 1-insert_data.sql | Inserts five predefined book records into the books table. |
+| 2-select_all.sql | Retrieves all rows and columns from the books table. |
