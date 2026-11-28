@@ -28,3 +28,6 @@ This project introduces SQL and the relational model using SQLite.
 | 4-filter_by_price.sql | Filters books with prices greater than 20. |
 | 4-filter_with_and.sql | Filters Tech books with prices greater than 30. |
 | 4-filter_with_or.sql | Filters Fantasy books or books priced below 10. |
+| 5-update_by_id.sql | Updates the price of the book with ID 3. |
+| 5-update_by_condition.sql | Increases stock by 5 for books published before 2000. |
+| 5-update_with_and.sql | Reduces the price of qualifying Tech books by 10 percent. |
