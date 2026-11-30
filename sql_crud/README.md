@@ -38,3 +38,8 @@ This project introduces SQL and the relational model using SQLite.
 | 7-order_by_year_desc.sql | Retrieves all books ordered by publication year descending. |
 | 7-limit_results.sql | Retrieves the three cheapest books. |
 | 7-order_and_limit.sql | Retrieves the five books with the highest stock. |
+| 8-count_books.sql | Counts the total number of books. |
+| 8-average_price.sql | Calculates the average book price. |
+| 8-max_stock.sql | Finds the maximum stock quantity. |
+| 8-total_stock.sql | Calculates the total number of units in stock. |
+| 8-min_price.sql | Finds the minimum book price. |
