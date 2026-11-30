@@ -43,3 +43,7 @@ This project introduces SQL and the relational model using SQLite.
 | 8-max_stock.sql | Finds the maximum stock quantity. |
 | 8-total_stock.sql | Calculates the total number of units in stock. |
 | 8-min_price.sql | Finds the minimum book price. |
+| 9-count_by_genre.sql | Counts the number of books in each genre. |
+| 9-average_price_by_genre.sql | Calculates the average book price for each genre. |
+| 9-total_stock_by_genre.sql | Calculates the total stock for each genre. |
+| 9-count_by_author.sql | Counts the number of books written by each author. |
