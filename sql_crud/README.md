@@ -47,3 +47,9 @@ This project introduces SQL and the relational model using SQLite.
 | 9-average_price_by_genre.sql | Calculates the average book price for each genre. |
 | 9-total_stock_by_genre.sql | Calculates the total stock for each genre. |
 | 9-count_by_author.sql | Counts the number of books written by each author. |
+| 10-select_tech_books.sql | Retrieves technical books published in or after 2000. |
+| 10-increase_stock.sql | Adds three units to books with fewer than five units in stock. |
+| 10-delete_zero_stock.sql | Deletes books with zero units in stock. |
+| 10-cheapest_available.sql | Retrieves the four cheapest books currently in stock. |
+| 10-stock_by_genre.sql | Calculates the total stock for each genre. |
+| 10-average_price_by_genre.sql | Calculates the average book price for each genre. |
