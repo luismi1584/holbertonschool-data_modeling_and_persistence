@@ -1,0 +1,45 @@
+# SQL - Joins & Relationships
+
+This project introduces relational database relationships,
+multi-table queries, joins, and subqueries using SQLite.
+
+## Learning Objectives
+
+- Understand one-to-one, one-to-many, and many-to-many relationships.
+- Distinguish primary keys from foreign keys.
+- Understand referential integrity.
+- Use INNER JOIN, LEFT JOIN, and CROSS JOIN.
+- Interpret NULL values in joins.
+- Work with junction tables.
+- Use subqueries for filtering and comparisons.
+
+## Environment
+
+- Ubuntu 20.04
+- SQLite 3.x
+- Database: library.db
+
+## Database Tables
+
+| Table | Records |
+| --- | ---: |
+| authors | 45 |
+| books | 140 |
+| students | 130 |
+| courses | 28 |
+| enrollments | 320 |
+
+## Relationships
+
+- books.author_id references authors.id.
+- enrollments.student_id references students.id.
+- enrollments.course_id references courses.id.
+- enrollments uses a composite primary key.
+- books.author_id permits NULL values.
+
+## Tasks
+
+| Task | Description |
+| --- | --- |
+| 0 | Understanding table relationships (no submission required). |
+| 1-books-with-authors.sql | Retrieves book titles and corresponding author names using INNER JOIN. |
