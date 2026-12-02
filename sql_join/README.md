@@ -46,3 +46,4 @@ multi-table queries, joins, and subqueries using SQLite.
 | 2-authors-with-books.sql | Retrieves all authors and their books using LEFT JOIN, including authors without books. |
 | 3-students-and-courses.sql | Retrieves students and their enrolled courses using two INNER JOINs through the enrollments junction table. |
 | 4-courses-and-students.sql | Retrieves all courses and their enrolled students using two LEFT JOINs, preserving courses without students. |
+| 5-students-with-enrollments.sql | Retrieves students enrolled in at least one course using a subquery with the IN operator. |
