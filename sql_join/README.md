@@ -49,3 +49,17 @@ multi-table queries, joins, and subqueries using SQLite.
 | 5-students-with-enrollments.sql | Retrieves students enrolled in at least one course using a subquery with the IN operator. |
 | 6-courses-above-average.sql | Retrieves courses with above-average enrollment using COUNT, GROUP BY, HAVING, and a nested AVG subquery over courses with enrollment records. |
 | 7-course-enrollment-count.sql | Retrieves all courses and their enrollment counts using LEFT JOIN, GROUP BY, and COUNT. |
+| 8-courses-and-instructors.sql | Retrieves courses and their instructors. |
+| 9-instructors-and-courses.sql | Retrieves all instructors and their assigned courses. |
+| 10-students-and-registered-courses.sql | Retrieves students and their registered courses. |
+| 11-course-registration-count.sql | Counts registrations for every course. |
+| 12-students-with-registrations.sql | Retrieves students with at least one registration. |
+| 13-courses-above-average-assignments.sql | Retrieves courses with above-average assignment counts. |
+| 14-courses-and-assignments.sql | Retrieves all courses and their assignments. |
+| 15-instructors-with-active-courses.sql | Retrieves instructors teaching courses with registered students. |
+
+## Integration Practice Dataset
+
+Tasks 8-15 use academy.db, containing instructors, students,
+courses, registrations, and assignments.
+All queries are read-only.
