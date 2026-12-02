@@ -44,3 +44,4 @@ multi-table queries, joins, and subqueries using SQLite.
 | 0 | Understanding table relationships (no submission required). |
 | 1-books-with-authors.sql | Retrieves book titles and corresponding author names using INNER JOIN. |
 | 2-authors-with-books.sql | Retrieves all authors and their books using LEFT JOIN, including authors without books. |
+| 3-students-and-courses.sql | Retrieves students and their enrolled courses using two INNER JOINs through the enrollments junction table. |
