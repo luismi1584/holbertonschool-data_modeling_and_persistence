@@ -47,4 +47,4 @@ multi-table queries, joins, and subqueries using SQLite.
 | 3-students-and-courses.sql | Retrieves students and their enrolled courses using two INNER JOINs through the enrollments junction table. |
 | 4-courses-and-students.sql | Retrieves all courses and their enrolled students using two LEFT JOINs, preserving courses without students. |
 | 5-students-with-enrollments.sql | Retrieves students enrolled in at least one course using a subquery with the IN operator. |
-| 6-courses-above-average.sql | Retrieves courses with above-average enrollment using COUNT, GROUP BY, HAVING, and a nested AVG subquery that includes courses with zero enrollments. |
+| 6-courses-above-average.sql | Retrieves courses with above-average enrollment using COUNT, GROUP BY, HAVING, and a nested AVG subquery over courses with enrollment records. |
