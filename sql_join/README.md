@@ -49,7 +49,7 @@ multi-table queries, joins, and subqueries using SQLite.
 | 5-students-with-enrollments.sql | Retrieves students enrolled in at least one course using a subquery with the IN operator. |
 | 6-courses-above-average.sql | Retrieves courses with above-average enrollment using COUNT, GROUP BY, HAVING, and a nested AVG subquery over courses with enrollment records. |
 | 7-course-enrollment-count.sql | Retrieves all courses and their enrollment counts using LEFT JOIN, GROUP BY, and COUNT. |
-| 8-courses-and-instructors.sql | Retrieves courses and their instructors. |
+| 8-courses-and-instructors.sql | Retrieves courses with assigned instructors using INNER JOIN. |
 | 9-instructors-and-courses.sql | Retrieves all instructors and their assigned courses. |
 | 10-students-and-registered-courses.sql | Retrieves students and their registered courses. |
 | 11-course-registration-count.sql | Counts registrations for every course. |
